@@ -23,7 +23,7 @@ The voice path streams audio over WebSockets. Faster-Whisper transcribes the cal
 | --- | --- |
 | Qwen3 4B adapter | Rank 16, 33,030,144 stored adapter parameters |
 | Validation loss | 0.446 at step 50 and 0.343 at step 100 |
-| Tool registry and input filters | 29 tests passed |
+| Tool registry and input filters | 30 tests passed, including a check that provider errors do not reveal caller details |
 | Next.js dashboard | 9 static pages generated |
 
 The checks cover model inference, application logic and the dashboard build. A live call through a carrier needs separate verification.

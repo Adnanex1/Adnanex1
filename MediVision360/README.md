@@ -2,7 +2,7 @@
 
 # MediVision360
 
-My version of MediVision360 brings two image classification workflows into one interface. Researchers can inspect an image, its overlay and the scores returned by the model.
+What should a medical imaging interface show when a model fails to load? I found a preset response in the brain scan workflow that could be mistaken for a prediction. I removed it and tested both the successful and unavailable states.
 
 <img src="results.svg" width="100%" alt="ResNet50 and MobileNetV2 each returned two finite scores for an artificial 224 × 224 RGB input.">
 
@@ -17,7 +17,7 @@ I checked both models with artificial 224 × 224 RGB inputs. Both produced finit
 
 ## Handling an unavailable model
 
-I changed the brain scan endpoint to return an explicit service error when the model cannot load. This prevents a preset finding from being displayed as an analysis.
+I deliberately made the model unavailable for one test, then restored it and sent the same artificial image through the API again.
 
 | Test condition | Observed response |
 | --- | --- |

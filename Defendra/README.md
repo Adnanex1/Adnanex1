@@ -14,6 +14,7 @@ The runtime scores flow statistics with a supervised classifier and a set of rul
 | --- | --- |
 | Detection | Loaded the saved scikit-learn SGD classifier and obtained a supervised score for a test flow |
 | API | 7 tests and 30 subtests passed, covering health, detection, alerts, dashboard routes and response controls |
+| Reliability | 2 regression tests passed. They check that alert sequences stay in chronological order and that the CNN still loads if the LSTM file is damaged. |
 | Forecasting | Trained, saved and reloaded both an LSTM and a temporal CNN, then ran each through the forecast service |
 | Dashboard | React production build completed with Vite |
 

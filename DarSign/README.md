@@ -2,7 +2,7 @@
 
 # DarSign
 
-I built DarSign to translate a hand movement into a home command. The web interface connects a camera feed to a gesture classifier and a 3D view of the home.
+Can a hand movement turn on a light without a spoken command? In my version of DarSign, a camera feed connects to a gesture classifier and a 3D view of the home. I used the guide videos to investigate which movements reach the classifier.
 
 <img src="results.svg" width="100%" alt="Across 12 guide clips, 4,166 frames yielded 1,256 usable overlapping input windows.">
 
@@ -29,13 +29,15 @@ I ran all 12 guide clips through hand tracking and the saved classifier. A windo
 | 11 | Volume up | 347 | 116 |
 | 12 | Wake word | 332 | 20 |
 
-**What I learned.** The most frequent prediction often differed from the clip label. I use these counts to check how much motion reaches the classifier. Measuring command accuracy will require isolating the gesture within each clip and testing across different signers and camera angles.
+The “close door” clip yielded 13 usable windows, while “previous track” yielded 177. The most frequent prediction often differed from the clip label. Before relying on the classifier for physical controls, I’d isolate the gesture within each clip and test with different signers and camera angles.
 
 ## Application checks
 
 The main page, 3D home and logo returned HTTP 200. The offline run used recorded inputs only. No Alexa routine or home device was triggered.
 
 **Model record** · 156,748 stored weight values · SHA-256 prefix `77e6661660ff828b` · Local run on 20 December 2026.
+
+This version builds on ICHARA AI. The original MIT license credits Mohamed Zahzouh.
 
 ---
 
