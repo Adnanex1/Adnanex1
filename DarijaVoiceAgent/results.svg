@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="326" viewBox="0 0 1080 326" role="img">
+<title>DarijaVoiceAgent · QWEN3 4B   /   TRAINING LOSS</title>
+<style>text{font-family:Consolas,monospace}.big{font-family:Arial,Helvetica,sans-serif;font-weight:bold}.spark{animation:fade 2.8s ease-in-out infinite}@keyframes fade{50%{opacity:.2}}@media(prefers-reduced-motion:reduce){.spark{animation:none}}</style>
+<rect width="1080" height="326" rx="16" fill="#100e1b"/>
+<text x="42" y="50" text-anchor="start"  font-size="22" fill="#ffb777" letter-spacing="2">QWEN3 4B   /   TRAINING LOSS</text>
+<text x="1037" y="50" text-anchor="end"  font-size="19" fill="#df9b94" letter-spacing="0">20 DEC 2026</text>
+<path d="M42 73L1038 73" stroke="#4b293b" stroke-width="1"/>
+<text x="42" y="148" text-anchor="start" class="big" font-size="41" fill="#fff2e0" letter-spacing="0">2.978 → 0.313</text>
+<text x="44" y="193" text-anchor="start"  font-size="24" fill="#df9b94" letter-spacing="0">Steps 10 to 120</text>
+<text x="45" y="267" text-anchor="start"  font-size="20" fill="#ffb777" letter-spacing="0">QLoRA   /   Rank 16</text>
+<path d="M464 259L1020 259" stroke="#4b293b" stroke-width="1"/>
+<text x="443" y="265" text-anchor="end"  font-size="18" fill="#df9b94" letter-spacing="0">0</text>
+<path d="M464 185L1020 185" stroke="#4b293b" stroke-width="1"/>
+<text x="443" y="191" text-anchor="end"  font-size="18" fill="#df9b94" letter-spacing="0">1.5</text>
+<path d="M464 111L1020 111" stroke="#4b293b" stroke-width="1"/>
+<text x="443" y="117" text-anchor="end"  font-size="18" fill="#df9b94" letter-spacing="0">3</text>
+<path d="M464.0 112.07 L514.5 208.96 L565.1 222.26 L615.6 229.28 L666.2 233.46 L716.7 238.5 L767.3 238.03 L817.8 240.7 L868.4 242.86 L918.9 243.59 L969.5 244.83 L1020.0 243.55V259H464Z" fill="#ff524a" opacity=".12"/><path d="M464.0 112.07 L514.5 208.96 L565.1 222.26 L615.6 229.28 L666.2 233.46 L716.7 238.5 L767.3 238.03 L817.8 240.7 L868.4 242.86 L918.9 243.59 L969.5 244.83 L1020.0 243.55" stroke="#ff584e" stroke-width="4" fill="none"/>
+<circle cx="464.0" cy="112.07" r="3.8" fill="#ff584e"/>
+<circle cx="514.5" cy="208.96" r="3.8" fill="#ff584e"/>
+<circle cx="565.1" cy="222.26" r="3.8" fill="#ff584e"/>
+<circle cx="615.6" cy="229.28" r="3.8" fill="#ff584e"/>
+<circle cx="666.2" cy="233.46" r="3.8" fill="#ff584e"/>
+<circle cx="716.7" cy="238.5" r="3.8" fill="#ff584e"/>
+<circle cx="767.3" cy="238.03" r="3.8" fill="#ff584e"/>
+<circle cx="817.8" cy="240.7" r="3.8" fill="#ff584e"/>
+<circle cx="868.4" cy="242.86" r="3.8" fill="#ff584e"/>
+<circle cx="918.9" cy="243.59" r="3.8" fill="#ff584e"/>
+<circle cx="969.5" cy="244.83" r="3.8" fill="#ff584e"/>
+<circle cx="1020.0" cy="243.55" r="3.8" fill="#ff584e"/>
+<circle cx="1020.0" cy="243.55" r="5" fill="#ffb777"/>
+<circle cx="1020.0" cy="243.55" r="11" class="spark" fill="none" stroke="#ffb777" stroke-width="2"/>
+<text x="464" y="295" text-anchor="start"  font-size="18" fill="#df9b94" letter-spacing="0">10</text>
+<text x="1020" y="295" text-anchor="end"  font-size="18" fill="#df9b94" letter-spacing="0">120</text></svg>

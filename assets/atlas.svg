@@ -659,10 +659,7 @@
 <path d="M802 131l6 1 4 4 5 -6 6 -1" fill="none" stroke="#4c1427" stroke-width="3" />
 <path d="M759 160l6 1 4 4 5 -6 6 -1" fill="none" stroke="#4c1427" stroke-width="3" />
 </g>
-<rect x="57" y="43" width="24" height="24" fill="none" stroke="#ff524a" stroke-width="3" transform="rotate(0 69 55)"/>
-<rect x="57" y="43" width="24" height="24" fill="none" stroke="#ff524a" stroke-width="3" transform="rotate(45 69 55)"/>
-<rect x="66" y="52" width="6" height="6" fill="#ffae74" />
-<text x="104" y="62" fill="#ffae74" font-size="21" letter-spacing="4" font-weight="bold">ADNANEX1</text>
+<text x="56" y="62" fill="#ffae74" font-size="21" letter-spacing="4" font-weight="bold">ADNANEX1</text>
 <text x="47" y="164" fill="#fff1dc" font-size="104" class="name" letter-spacing="-6">Adnane</text>
 <text x="47" y="259" fill="#fff1dc" font-size="104" class="name" letter-spacing="-6">Rahaoui<tspan dx="6" class="tw" fill="#ff524a">.</tspan></text>
 <text x="55" y="311" fill="#fff1dc" font-size="29" class="name" letter-spacing="0.2">AI Engineering Student</text>

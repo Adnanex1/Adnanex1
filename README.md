@@ -10,34 +10,36 @@ I fine-tune language models and build the interfaces around them. Two examples a
 
 ## Selected projects
 
+Open a project to see the design choices and results from local tests.
+
 <table>
 <tr>
 <td width="104" align="center"><img src="assets/voice.svg" width="76" alt="Voice"></td>
-<td><strong>DarijaVoiceAgent</strong> &nbsp; · &nbsp; Conversational AI<br>
+<td><strong><a href="https://github.com/Adnanex1/Adnanex1/tree/main/DarijaVoiceAgent">DarijaVoiceAgent ↗</a></strong> &nbsp; · &nbsp; Conversational AI<br>
 I fine-tuned Qwen3 4B on Moroccan Darija for customer support. The agent connects speech recognition, directory search and voice synthesis. Callers can interrupt a reply or ask for a human agent.<br>
 <sub>QWEN3 &nbsp; / &nbsp; QLORA &nbsp; / &nbsp; FASTER-WHISPER &nbsp; / &nbsp; WEBSOCKETS</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="assets/aya.svg" width="76" alt="Translation"></td>
-<td><strong>Aya Expanse</strong> &nbsp; · &nbsp; Multilingual translation<br>
+<td><strong><a href="https://github.com/Adnanex1/Adnanex1/tree/main/Aya%20Expanse">Aya Expanse ↗</a></strong> &nbsp; · &nbsp; Multilingual translation<br>
 I adapted Aya Expanse 8B with 4-bit QLoRA. The translator offers 11 languages and lets readers choose a literal or natural translation, adjust formality and ask for a grammar explanation. It also takes text from documents and images.<br>
 <sub>PYTORCH &nbsp; / &nbsp; TRANSFORMERS &nbsp; / &nbsp; PEFT &nbsp; / &nbsp; FASTAPI</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="assets/sign.svg" width="76" alt="Gesture tracking"></td>
-<td><strong>DarSign</strong> &nbsp; · &nbsp; Accessible home automation<br>
-I use MediaPipe to track both hands and a two-layer LSTM to classify 30-frame sequences into 12 gesture classes. The app maps recognized gestures to audio feedback or Alexa routines and displays the home in 3D.<br>
+<td><strong><a href="https://github.com/Adnanex1/Adnanex1/tree/main/DarSign">DarSign ↗</a></strong> &nbsp; · &nbsp; Accessible home automation<br>
+I use MediaPipe to track both hands and a two-layer LSTM to score 12 gestures over 30-frame sequences. The app maps recognized gestures to audio feedback or Alexa routines and displays the home in 3D.<br>
 <sub>MEDIAPIPE &nbsp; / &nbsp; TENSORFLOW &nbsp; / &nbsp; OPENCV &nbsp; / &nbsp; FLASK</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="assets/defense.svg" width="76" alt="Network defense"></td>
-<td><strong>Defendra</strong> &nbsp; · &nbsp; Network defense<br>
+<td><strong><a href="https://github.com/Adnanex1/Adnanex1/tree/main/Defendra">Defendra ↗</a></strong> &nbsp; · &nbsp; Network defense<br>
 I built a dashboard that scores network flows, highlights the features behind each alert and shows how traffic changes over time. The detector combines a supervised classifier with rules. I also built training pipelines for LSTM and temporal CNN forecasts.<br>
 <sub>SCIKIT-LEARN &nbsp; / &nbsp; KERAS &nbsp; / &nbsp; FASTAPI &nbsp; / &nbsp; REACT</sub></td>
 </tr>
 <tr>
 <td align="center"><img src="assets/vision.svg" width="76" alt="Medical imaging"></td>
-<td><strong>MediVision360</strong> &nbsp; · &nbsp; Medical imaging research<br>
+<td><strong><a href="https://github.com/Adnanex1/Adnanex1/tree/main/MediVision360">MediVision360 ↗</a></strong> &nbsp; · &nbsp; Medical imaging research<br>
 My version brings brain scan and skin image classification into one workspace. It pairs ResNet50 and MobileNetV2 with a web interface for reviewing image overlays and model scores. The results are for research use only.<br>
 <sub>RESNET50 &nbsp; / &nbsp; MOBILENETV2 &nbsp; / &nbsp; OPENCV &nbsp; / &nbsp; REACT</sub></td>
 </tr>
@@ -51,9 +53,26 @@ These are the logged training losses from my two fine-tuning runs. Each chart ha
 
 ## Tools I work with
 
-<img src="assets/tools.svg" width="100%" alt="Python, PyTorch, TensorFlow, Hugging Face, OpenCV, FastAPI, React and TypeScript">
+<img src="assets/tools.svg" width="100%" alt="Scrolling collection of my AI, software and infrastructure tools. The complete list follows.">
 
-I use **PEFT** and **bitsandbytes** for fine-tuning, **Next.js** for dashboards, and **PostgreSQL**, **Redis** and **Qdrant** for application data, session memory and retrieval.
+<details>
+<summary>Explore all 72 tools and technologies</summary>
+
+**Machine learning and data**
+
+Python · PyTorch · TensorFlow · Hugging Face · OpenCV · scikit-learn · Keras · NumPy · pandas · MediaPipe · YOLO · Jupyter · MATLAB · Matplotlib · Seaborn · CUDA · Transformers · PEFT · bitsandbytes · TRL · Whisper · Ollama · llama.cpp · vLLM
+
+**Web applications and APIs**
+
+React · TypeScript · Next.js · FastAPI · Vue.js · Three.js · JavaScript · HTML5 · CSS · Tailwind CSS · Vite · Node.js · Flask · Gradio · Socket.IO · WebSockets · Axios · Pydantic · Uvicorn · Leaflet · Recharts · Framer Motion · Zustand · TanStack Query
+
+**Infrastructure, testing and integrations**
+
+Docker · PostgreSQL · Redis · Git · GitHub · Qdrant · Grafana · Prometheus · Sentry · Langfuse · SQLAlchemy · pytest · GitHub Actions · PowerShell · Bash · npm · Azure Speech · Coqui TTS · Twilio · WhatsApp API · Tesseract · PaddleOCR · EasyOCR · Scapy
+
+<sub>Brand icons from <a href="https://simpleicons.org/">Simple Icons</a>. The tool list includes integrations and development environments.</sub>
+
+</details>
 
 ## Background
 

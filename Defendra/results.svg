@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="326" viewBox="0 0 1080 326" role="img">
+<title>Defendra · DEFENDRA   /   API TESTS</title>
+<style>text{font-family:Consolas,monospace}.big{font-family:Arial,Helvetica,sans-serif;font-weight:bold}.spark{animation:fade 2.8s ease-in-out infinite}@keyframes fade{50%{opacity:.2}}@media(prefers-reduced-motion:reduce){.spark{animation:none}}</style>
+<rect width="1080" height="326" rx="16" fill="#100e1b"/>
+<text x="42" y="50" text-anchor="start"  font-size="22" fill="#ffb777" letter-spacing="2">DEFENDRA   /   API TESTS</text>
+<text x="1037" y="50" text-anchor="end"  font-size="19" fill="#df9b94" letter-spacing="0">20 DEC 2026</text>
+<path d="M42 73L1038 73" stroke="#4b293b" stroke-width="1"/>
+<text x="41" y="165" text-anchor="start" class="big" font-size="78" fill="#fff2e0" letter-spacing="0">7 / 7</text>
+<text x="44" y="205" text-anchor="start"  font-size="24" fill="#df9b94" letter-spacing="0">Tests passed</text>
+<text x="44" y="265" text-anchor="start"  font-size="22" fill="#ffb777" letter-spacing="0">30 subtests passed</text>
+<path d="M373 114l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="410" y="120" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">API health</text>
+<path d="M712 114l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="749" y="120" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">Detection &amp; alerts</text>
+<path d="M373 162l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="410" y="168" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">Dashboard</text>
+<path d="M712 162l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="749" y="168" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">Capture controls</text>
+<path d="M373 210l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="410" y="216" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">Defense controls</text>
+<path d="M712 210l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="749" y="216" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">Frontend routes</text>
+<path d="M373 258l7 7 15 -17" stroke="#ff584e" stroke-width="4" fill="none"/>
+<text x="410" y="264" text-anchor="start" class="big" font-size="22" fill="#fff2e0" letter-spacing="0">Response logic</text></svg>

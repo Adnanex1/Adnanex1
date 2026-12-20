@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="326" viewBox="0 0 1080 326" role="img">
+<title>MediVision360 · MEDIVISION360   /   MODEL CHECK</title>
+<style>text{font-family:Consolas,monospace}.big{font-family:Arial,Helvetica,sans-serif;font-weight:bold}.spark{animation:fade 2.8s ease-in-out infinite}@keyframes fade{50%{opacity:.2}}@media(prefers-reduced-motion:reduce){.spark{animation:none}}</style>
+<rect width="1080" height="326" rx="16" fill="#100e1b"/>
+<text x="42" y="50" text-anchor="start"  font-size="22" fill="#ffb777" letter-spacing="2">MEDIVISION360   /   MODEL CHECK</text>
+<text x="1037" y="50" text-anchor="end"  font-size="19" fill="#df9b94" letter-spacing="0">20 DEC 2026</text>
+<path d="M42 73L1038 73" stroke="#4b293b" stroke-width="1"/>
+<text x="42" y="138" text-anchor="start" class="big" font-size="37" fill="#fff2e0" letter-spacing="0">ResNet50</text>
+<text x="42" y="179" text-anchor="start"  font-size="22" fill="#df9b94" letter-spacing="0">224 × 224 RGB   →   2 scores</text>
+<path d="M42 218L508 218" stroke="#4b293b" stroke-width="14"/>
+<path d="M42 218L508 218" stroke="#ff584e" stroke-width="14"/>
+<text x="42" y="269" text-anchor="start"  font-size="21" fill="#fff2e0" letter-spacing="0">24,112,770 stored weight values</text>
+<text x="556" y="138" text-anchor="start" class="big" font-size="37" fill="#fff2e0" letter-spacing="0">MobileNetV2</text>
+<text x="556" y="179" text-anchor="start"  font-size="22" fill="#df9b94" letter-spacing="0">224 × 224 RGB   →   2 scores</text>
+<path d="M556 218L1022 218" stroke="#4b293b" stroke-width="14"/>
+<path d="M556 218L603 218" stroke="#ffb777" stroke-width="14"/>
+<text x="556" y="269" text-anchor="start"  font-size="21" fill="#fff2e0" letter-spacing="0">2,422,210 stored weight values</text></svg>
