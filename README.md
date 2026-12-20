@@ -1,6 +1,6 @@
 <img src="assets/atlas.svg" width="100%" alt="Adnane Rahaoui · AI Engineering Student · Fès, Morocco">
 
-### Salam, I’m Adnane.
+### Hey, I’m Adnane.
 
 I study artificial intelligence at **Université Euro-Méditerranéenne de Fès**. I’m especially interested in what happens when people switch languages mid-sentence, speak Moroccan Darija, or use their hands to communicate.
 
